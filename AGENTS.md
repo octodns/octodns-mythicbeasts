@@ -79,7 +79,7 @@ For subsequent commits, use normal git commits. When the work is ready, push the
 - **Setup**: run `./script/bootstrap` to create the virtual environment and install runtime and development dependencies.
 - **Formatting**: run `./script/format` to apply `isort` and `black`.
 - **Linting**: run `./script/lint` to run `pyflakes`.
-- **Tests**: run `./script/test` or `pytest --disable-network`.
+- **Tests**: run `./script/test` or `pytest --disable-socket`.
 - **Full CI check**: run `./script/cibuild`.
 - **Coverage**: run `./script/coverage` to confirm the provider remains well covered by tests.
 
